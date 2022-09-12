@@ -1,7 +1,5 @@
 [Home](https://github.com/TimmysApp/ScrollViewStyle/wiki)
 
-# Body
-
 One of the requirements of the protocol is the following function:
 
 ```
