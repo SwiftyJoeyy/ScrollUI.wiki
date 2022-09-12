@@ -11,8 +11,8 @@
 
 * ### ComplexScrollViewStyle
 
-  1. **[scrollFrame(width: CGFloat?, height: CGFloat?, alignment: Alignment?) -> OffsetsWrapper] (https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
-  2. **[onScroll() -> (OffsetsWrapper || some VIEW)](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
-  3. **[anchor](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
-  4. **[scrollContainer](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
+  1. **[`scrollFrame(width: CGFloat?, height: CGFloat?, alignment: Alignment?) -> OffsetsWrapper`](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
+  2. **[`onScroll(_ type: OffsetType) -> (OffsetsWrapper || some View)`](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
+  3. **[`anchor(id: Any) -> some View`](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
+  4. **[`scrollContainer() -> some View`](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
 ***
