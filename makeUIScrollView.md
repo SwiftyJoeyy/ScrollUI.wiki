@@ -3,10 +3,26 @@
 When creating a `ScrollViewStyle`, you can optionally implement the following function:
 
 ```
-func makeUIScrollView(_ scrollView: UIScrollView) {
+func make(uiScrollView: UIScrollView) {
 }
 ```
 
-This implementation allows you to further customize the `ScrollView`, giving you even more control over what the user experiences.
+This implementation allows you to further customize the `ScrollView`, giving you even more control over what the user experiences by introspecting `UIScrollView`.
 
-Please Note: **Do not** assign the `UIScrollViewDelegate` as it'll be overridden. You can subclass `ScrollViewContainer` to implement custom functions & extend the delegate, then use it with `makeCoordinator`.
+Please Note: **Do not** assign the `UIScrollViewDelegate` as it'll be overridden. You can subclass `ScrollViewContainer` to implement custom logic & extend the delegate, then use it with `makeCoordinator`.
+
+Examples:
+
+```
+func make(uiScrollView: UIScrollView) {
+    uiScrollView.bounces = false
+}
+```
+
+```
+func make(uiScrollView: UIScrollView) {
+    uiScrollView.indicatorStyle = .black
+}
+```
+
+Checkout [`UIScrollView`](https://developer.apple.com/documentation/uikit/uiscrollview) for more info.
