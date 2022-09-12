@@ -1,5 +1,5 @@
 [Back](https://github.com/TimmysApp/ScrollViewStyle/wiki)
-# makeUIScrollView
+# UIScrollView
 
 When creating a `ScrollViewStyle`, you can optionally implement the following function:
 
