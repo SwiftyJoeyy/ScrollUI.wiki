@@ -4,10 +4,10 @@
 
 * ### ScrollViewStyle
 
-  1. **[makeUIScrollView](https://github.com/TimmysApp/ScrollViewStyle/wiki/makeUIScrollView)**
-  2. **[body](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
-  3. **[scrollViewStyle](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
-  4. **[makeCoordinator](https://github.com/TimmysApp/ScrollViewStyle/wiki/makeUIScrollView)**
+  1. **[`make(uiScrollView: UIScrollView)`](https://github.com/TimmysApp/ScrollViewStyle/wiki/makeUIScrollView)**
+  2. **[`make(body: AnyView, context: Context) -> some View`](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
+  3. **[`scrollViewStyle(style: Style) -> some View`](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
+  4. **[`makeCoordinator() -> ScrollViewCoordinator`](https://github.com/TimmysApp/ScrollViewStyle/wiki/makeUIScrollView)**
 
 * ### ComplexScrollViewStyle
 
