@@ -1,5 +1,4 @@
 [Back](https://github.com/TimmysApp/ScrollViewStyle/wiki)
-
 # makeUIScrollView
 
 When creating a `ScrollViewStyle`, you can optionally implement the following function:
@@ -11,9 +10,9 @@ func make(uiScrollView: UIScrollView) {
 
 This implementation allows you to further customize the `ScrollView`, giving you even more control over what the user experiences by introspecting `UIScrollView`.
 
-Please Note: **Do not** assign the `UIScrollViewDelegate` as it'll be overridden. You can subclass `ScrollViewContainer` to implement custom logic & extend the delegate, then use it with `makeCoordinator`.
+* Warning **Do not** assign the `UIScrollViewDelegate` as it'll be overridden. You can subclass `ScrollViewContainer` to implement custom logic & extend the delegate, then use it with `makeCoordinator`.
 
-Examples:
+* Examples:
 
 ```
 func make(uiScrollView: UIScrollView) {
@@ -27,4 +26,4 @@ func make(uiScrollView: UIScrollView) {
 }
 ```
 
-Checkout [`UIScrollView`](https://developer.apple.com/documentation/uikit/uiscrollview) for more info.
+* Info: Checkout [`UIScrollView`](https://developer.apple.com/documentation/uikit/uiscrollview) for more info.
