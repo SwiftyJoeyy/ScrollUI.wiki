@@ -6,7 +6,7 @@
 
   1. **[`make(uiScrollView: UIScrollView)`](https://github.com/TimmysApp/ScrollViewStyle/wiki/UIScrollView)**
   2. **[`make(body: AnyView, context: Context) -> some View`](https://github.com/TimmysApp/ScrollViewStyle/wiki/Body)**
-  3. **[`scrollViewStyle(style: Style) -> some View`](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
+  3. **[`scrollViewStyle(_ style: Style) -> some View`](https://github.com/NoeOnJupiter/SImages/wiki/DownsampledImage)**
   4. **[`makeCoordinator() -> some Delegate`](https://github.com/TimmysApp/ScrollViewStyle/wiki/makeUIScrollView)**
 
 * ### ComplexScrollViewStyle
